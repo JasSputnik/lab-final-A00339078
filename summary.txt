@@ -1,0 +1,3 @@
+This is where I'm supposed to write 2-3 lines about my work so far:
+First I initialized the git repo, added README.md. 
+Then I switched out to feature/summary, and now I'm writing the file for summary.
